@@ -1,0 +1,6 @@
+﻿case,segment_id,source,translation,bold_ok,list_ok,code_ok,numbers_ok
+bold,s001,**Sarcopenia** currently affects 10–27% of people worldwide and 30–37% in the Russian Federation.,**Саркопения** в настоящее время поражает 10–27% населения мира и 30–37% в Российской Федерации.,True,True,True,True
+list,s002,"- Sarcopenia screening in primary care: opportunities and limitations
+- The evolution of sarcopenia diagnostic criteria reflects a shift from muscle mass assessment to an integrative model...","- Скрининг саркопении в первичной помощи: возможности и ограничения
+- Эволюция диагностических критериев саркопении отражает переход от оценки мышечной массы к интегративной модели...",True,True,True,True
+code,s001,Sarcopenia currently affects 10–27% of people worldwide and 30–37% in the Russian Federation. Set `MAX_RATE = 200` in `config/params.yaml`.,Саркопения в настоящее время поражает 10–27% населения мира и 30–37% в Российской Федерации. Установите `MAX_RATE = 200` в `config/params.yaml`.,True,True,True,True
